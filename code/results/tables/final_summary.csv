@@ -1,0 +1,32 @@
+Track,Metric,Value
+A — Segmentation,Optimal k,
+A — Segmentation,Best k,3
+A — Segmentation,Silhouette Score,0.4961
+A — Segmentation,Davies–Bouldin Index,0.8288
+A — Segmentation,WCSS,3059.26
+A — Segmentation,Segment 'At-Risk Customers' — Count,1613
+A — Segmentation,Segment 'At-Risk Customers' — Avg Monetary (RWF),5298
+A — Segmentation,Segment 'Potential Loyalists' — Count,80
+A — Segmentation,Segment 'Potential Loyalists' — Avg Monetary (RWF),15609
+A — Segmentation,Segment 'Champions' — Count,363
+A — Segmentation,Segment 'Champions' — Avg Monetary (RWF),101548
+B — Classification,Logistic Regression — Accuracy,0.8976
+B — Classification,Logistic Regression — Precision,0.7466
+B — Classification,Logistic Regression — Recall,0.9026
+B — Classification,Logistic Regression — F1,0.8172
+B — Classification,Logistic Regression — ROC_AUC,0.9641
+B — Classification,Random Forest — Accuracy,0.9828
+B — Classification,Random Forest — Precision,0.9612
+B — Classification,Random Forest — Recall,0.9715
+B — Classification,Random Forest — F1,0.9663
+B — Classification,Random Forest — ROC_AUC,0.9988
+B — Classification,XGBoost — Accuracy,0.9925
+B — Classification,XGBoost — Precision,0.9834
+B — Classification,XGBoost — Recall,0.9869
+B — Classification,XGBoost — F1,0.9852
+B — Classification,XGBoost — ROC_AUC,0.9995
+C — Recommendation,precision@5,0.0243
+C — Recommendation,recall@5,0.0642
+C — Recommendation,precision@10,0.0258
+C — Recommendation,recall@10,0.1241
+C — Recommendation,ap,0.0621

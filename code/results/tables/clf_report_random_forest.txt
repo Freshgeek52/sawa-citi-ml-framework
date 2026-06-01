@@ -1,0 +1,10 @@
+Classification Report — Random Forest
+============================================================
+              precision    recall  f1-score   support
+
+    Standard       0.99      0.99      0.99      2478
+  High-Value       0.96      0.97      0.97       842
+
+    accuracy                           0.98      3320
+   macro avg       0.98      0.98      0.98      3320
+weighted avg       0.98      0.98      0.98      3320
