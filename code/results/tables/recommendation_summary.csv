@@ -1,0 +1,6 @@
+Metric,Value
+precision@5,0.0243
+recall@5,0.0642
+precision@10,0.0258
+recall@10,0.1241
+ap,0.0621

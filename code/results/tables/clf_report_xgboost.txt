@@ -1,0 +1,10 @@
+Classification Report — XGBoost
+============================================================
+              precision    recall  f1-score   support
+
+    Standard       1.00      0.99      0.99      2478
+  High-Value       0.98      0.99      0.99       842
+
+    accuracy                           0.99      3320
+   macro avg       0.99      0.99      0.99      3320
+weighted avg       0.99      0.99      0.99      3320

@@ -1,0 +1,10 @@
+Classification Report — Logistic Regression
+============================================================
+              precision    recall  f1-score   support
+
+    Standard       0.96      0.90      0.93      2478
+  High-Value       0.75      0.90      0.82       842
+
+    accuracy                           0.90      3320
+   macro avg       0.86      0.90      0.87      3320
+weighted avg       0.91      0.90      0.90      3320

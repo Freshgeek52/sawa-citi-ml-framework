@@ -3,19 +3,18 @@
 # ============================================================
 code/data/raw/
 code/data/processed/
-code/data/benchmark/
 *.xlsx
 *.xls
 *.csv.gz
 
 # ============================================================
-# THESIS WRITING — kept local only
+# THESIS WRITING — kept local only (anchored to repo root)
 # ============================================================
-chapters/
-references/
-figures/
-templates/
-output/
+/chapters/
+/references/
+/figures/
+/templates/
+/output/
 *.pdf
 *.docx
 CLAUDE.md
