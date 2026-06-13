@@ -38,7 +38,7 @@ This repository contains the complete thesis project: written chapters (Markdown
 
 ```
 thesis/
-├── CLAUDE.md                        # Project rules (read this first for Claude Code)
+├── overview.md                        # Project rules 
 ├── README.md
 ├── .gitignore
 ├── chapters/                        # Thesis writing (Markdown source)
